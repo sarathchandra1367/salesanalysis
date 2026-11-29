@@ -1,0 +1,201 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+T1001,Smartwatch,Electronics,Delhi,3,6000,2026-05-06
+T1002,Jacket,Clothing,Mumbai,12,3500,2026-02-22
+T1003,Headphones,Electronics,Kolkata,7,2500,2026-01-17
+T1004,Laptop,Electronics,Delhi,2,55000,2026-04-30
+T1005,Laptop,Electronics,Kolkata,2,55000,2026-10-07
+T1006,Study Table,Furniture,Mumbai,8,4800,2026-10-29
+T1007,Rice 5kg,Grocery,Delhi,3,450,2026-08-05
+T1008,Tea Pack,Grocery,Bangalore,3,250,2026-04-21
+T1009,Tea Pack,Grocery,Delhi,2,250,2026-07-14
+T1010,Smartwatch,Electronics,Bangalore,3,6000,2026-11-06
+T1011,,Grocery,Delhi,12,450,2026-08-24
+T1012,Smartwatch,Electronics,Chennai,1,6000,2026-10-10
+T1013,Cooking Oil,Grocery,Hyderabad,10,180,2026-07-05
+T1014,Sneakers,Clothing,Hyderabad,2,3200,2026-01-24
+T1015,Jacket,Clothing,Bangalore,2,3500,2026-04-30
+T1016,Smartwatch,Electronics,Chennai,3,6000,2026-08-21
+T1017,Biscuits,Grocery,Mumbai,6,30,2026-07-01
+T1018,Sneakers,Clothing,Hyderabad,5,3200,2026-02-06
+T1019,Jeans,Clothing,Kolkata,12,1800,2026-05-06
+T1020,Jeans,Clothing,Chennai,7,1800,2026-05-19
+T1021,Jacket,Clothing,Hyderabad,6,3500,2026-01-29
+T1022,Jacket,Clothing,Delhi,6,3500,2026-07-25
+T1023,Rice 5kg,Grocery,Delhi,4,450,2026-10-18
+T1024,Tea Pack,Grocery,Mumbai,11,250,2026-09-13
+T1025,Office Chair,Furniture,Hyderabad,4,6500,2026-03-15
+T1026,Rice 5kg,Grocery,Mumbai,4,450,2026-10-15
+T1027,Rice 5kg,Grocery,Hyderabad,10,450,2026-08-08
+T1028,Office Chair,Furniture,Bangalore,2,6500,2026-03-12
+T1029,Pen Set,Stationery,Delhi,1,120,2026-02-26
+T1030,T-Shirt,Clothing,Hyderabad,3,700,2026-08-05
+T1031,Headphones,Electronics,Chennai,7,2500,2026-11-02
+T1032,Notebook,Stationery,Kolkata,5,60,2026-10-11
+T1033,Laptop,Electronics,Hyderabad,1,55000,2026-10-02
+T1034,Rice 5kg,Grocery,Hyderabad,-2,450,2026-02-27
+T1035,Cooking Oil,Grocery,Chennai,3,180,2026-08-21
+T1036,Laptop,Electronics,Hyderabad,3,55000,2026-09-14
+T1037,Jeans,Clothing,Kolkata,2,1800,2026-11-17
+T1038,Cooking Oil,Grocery,Hyderabad,9,180,2026-11-08
+T1039,Sneakers,Clothing,Mumbai,6,3200,2026-03-24
+T1040,Laptop,Electronics,Kolkata,3,55000,2026-09-08
+T1041,Laptop,Electronics,Delhi,3,55000,2026-06-07
+T1042,Jacket,Clothing,Delhi,4,3500,2026-10-18
+T1043,Headphones,Electronics,Delhi,12,2500,2026-09-06
+T1044,Headphones,Electronics,Kolkata,3,2500,2026-03-07
+T1045,Pen Set,Stationery,Kolkata,3,120,2026-05-16
+T1046,Study Table,Furniture,,9,4800,2026-04-13
+T1047,Cooking Oil,Grocery,Chennai,11,180,2026-07-11
+T1048,Notebook,Stationery,Kolkata,8,60,2026-03-03
+T1049,Jacket,Clothing,Mumbai,2,3500,2026-06-23
+T1050,Laptop,Electronics,Kolkata,2,55000,2026-10-29
+T1051,Jacket,Clothing,Delhi,2,3500,2026-01-31
+T1052,Jacket,Clothing,Delhi,1,3500,2026-06-19
+T1053,Headphones,Electronics,Kolkata,4,2500,2026-05-23
+T1054,Pen Set,Stationery,Mumbai,9,120,2026-03-09
+T1055,Pen Set,Stationery,Mumbai,8,120,2026-07-28
+T1056,Sneakers,Clothing,Delhi,2,3200,2026-08-09
+T1057,Biscuits,Grocery,Chennai,7,30,2026-08-28
+T1058,Smartphone,Electronics,Hyderabad,1,18000,2026-02-01
+T1059,Office Chair,Furniture,Hyderabad,3,6500,2026-02-25
+T1060,Jacket,Clothing,Mumbai,4,3500,2026-10-02
+T1061,Notebook,Stationery,Mumbai,7,60,2026-04-04
+T1062,Rice 5kg,Grocery,Chennai,4,450,2026-02-08
+T1063,Notebook,Stationery,Kolkata,2,60,2026-01-26
+T1064,Laptop,Electronics,Delhi,2,55000,2026-03-27
+T1065,Study Table,Furniture,Chennai,8,4800,2026-04-20
+T1066,Office Chair,Furniture,Delhi,2,6500,2026-07-14
+T1067,Laptop,Electronics,Chennai,3,55000,2026-08-21
+T1068,Cooking Oil,Grocery,Chennai,12,180,2026-10-12
+T1069,Pen Set,Stationery,Mumbai,4,120,2026-06-01
+T1070,Sneakers,Clothing,Delhi,10,3200,2026-10-05
+T1071,Smartphone,Electronics,Hyderabad,3,18000,2026-01-30
+T1072,Smartphone,Electronics,Kolkata,4,18000,2026-09-15
+T1073,Jeans,Clothing,Delhi,9,1800,2026-02-11
+T1074,Jeans,Clothing,Delhi,10,1800,2026-02-04
+T1075,Jacket,Clothing,Chennai,2,3500,2026-10-19
+T1076,Jacket,Clothing,Kolkata,10,3500,2026-01-21
+T1077,Headphones,Electronics,Chennai,11,2500,2026-10-26
+T1078,Tea Pack,Grocery,Bangalore,4,250,2026-06-10
+T1079,Jacket,Clothing,Bangalore,,3500,2026-03-09
+T1080,Cooking Oil,Grocery,Chennai,6,180,2026-02-07
+T1081,Laptop,Electronics,Chennai,1,55000,2026-02-07
+T1082,Sneakers,Clothing,Kolkata,5,3200,2026-03-09
+T1083,Biscuits,Grocery,Delhi,4,30,2026-07-09
+T1084,Cooking Oil,Grocery,Mumbai,8,180,2026-10-06
+T1085,Cooking Oil,Grocery,Kolkata,11,180,2026-09-28
+T1086,Laptop,Electronics,Hyderabad,3,55000,2026-02-23
+T1087,T-Shirt,Clothing,Bangalore,2,700,2026-02-24
+T1088,T-Shirt,Clothing,Bangalore,5,700,2026-11-06
+T1089,Sneakers,Clothing,Hyderabad,6,3200,2026-04-15
+T1090,Rice 5kg,Grocery,Kolkata,8,450,2026-05-09
+T1091,Smartphone,Electronics,Delhi,4,18000,2026-05-22
+T1092,Smartphone,Electronics,Delhi,3,18000,2026-03-08
+T1093,Rice 5kg,Grocery,Mumbai,12,450,2026-08-15
+T1094,Study Table,Furniture,Kolkata,1,4800,2026-02-27
+T1095,Headphones,Electronics,Hyderabad,3,2500,2026-10-07
+T1096,Smartphone,Electronics,Bangalore,2,18000,2026-08-09
+T1097,T-Shirt,Clothing,Delhi,5,700,2026-07-06
+T1098,Smartphone,Electronics,Bangalore,2,18000,2026-05-08
+T1099,Smartwatch,Electronics,Bangalore,4,6000,2026-11-14
+T1100,T-Shirt,Clothing,Mumbai,3,0,2026-04-01
+T1101,Study Table,Furniture,Delhi,3,4800,2026-06-20
+T1102,Study Table,Furniture,Hyderabad,12,4800,2026-05-08
+T1103,Rice 5kg,Grocery,Mumbai,12,450,2026-02-25
+T1104,Office Chair,Furniture,Delhi,4,6500,2026-04-24
+T1105,Sneakers,Clothing,Chennai,6,3200,2026-06-06
+T1106,Jacket,Clothing,Mumbai,1,3500,2026-04-09
+T1107,Office Chair,Furniture,Bangalore,3,6500,2026-02-05
+T1108,Rice 5kg,Grocery,Bangalore,11,450,2026-09-18
+T1109,Office Chair,Furniture,Hyderabad,3,6500,2026-01-15
+T1110,Smartwatch,Electronics,Bangalore,2,6000,2026-10-25
+T1111,Rice 5kg,Grocery,Delhi,2,450,2026-11-02
+T1112,Study Table,Furniture,Bangalore,12,4800,2026-06-10
+T1113,Study Table,Furniture,Kolkata,9,4800,2026-03-01
+T1114,Office Chair,Furniture,Kolkata,2,6500,2026-05-11
+T1115,Smartphone,Electronics,Hyderabad,4,18000,2026-01-01
+T1116,Sneakers,Clothing,Bangalore,7,3200,2026-02-05
+T1117,Tea Pack,Grocery,Kolkata,6,250,2026-03-05
+T1118,Cooking Oil,Grocery,Kolkata,5,180,2026-07-29
+T1119,Tea Pack,Grocery,Chennai,12,250,2026-06-01
+T1120,T-Shirt,Clothing,Mumbai,7,700,2026-07-14
+T1121,Jeans,,Kolkata,10,1800,2026-06-04
+T1122,Office Chair,Furniture,Kolkata,1,6500,2026-06-05
+T1123,Cooking Oil,Grocery,Mumbai,7,180,2026-10-24
+T1124,Tea Pack,Grocery,Chennai,8,250,2026-08-15
+T1125,Sneakers,Clothing,Kolkata,8,3200,2026-03-28
+T1126,Headphones,Electronics,Bangalore,9,2500,2026-11-14
+T1127,Tea Pack,Grocery,Delhi,4,250,2026-06-08
+T1128,Jacket,Clothing,Mumbai,3,3500,2026-01-13
+T1129,Smartphone,Electronics,Mumbai,4,18000,2026-11-09
+T1130,Headphones,Electronics,Chennai,7,2500,2026-10-22
+T1131,Sneakers,Clothing,Hyderabad,12,3200,2026-07-16
+T1132,Pen Set,Stationery,Chennai,4,120,2026-03-17
+T1133,Laptop,Electronics,Delhi,4,55000,2026-04-23
+T1134,Jeans,Clothing,Hyderabad,9,1800,2026-08-26
+T1135,Smartphone,Electronics,Kolkata,2,18000,2026-03-04
+T1136,Notebook,Stationery,Mumbai,8,60,2026-09-29
+T1137,Tea Pack,Grocery,Chennai,10,250,2026-09-16
+T1138,Study Table,Furniture,Kolkata,8,4800,2026-03-23
+T1139,Pen Set,Stationery,Chennai,5,120,2026-05-07
+T1140,Rice 5kg,Grocery,Kolkata,8,450,2026-11-17
+T1141,Jacket,Clothing,Bangalore,8,3500,2026-02-09
+T1142,Cooking Oil,Grocery,Mumbai,5,180,2026-06-21
+T1143,Tea Pack,Grocery,Kolkata,2,250,2026-03-12
+T1144,T-Shirt,Clothing,Mumbai,7,700,2026-03-20
+T1145,Sneakers,Clothing,Delhi,7,3200,2026-07-28
+T1146,Tea Pack,Grocery,Kolkata,8,250,2026-08-01
+T1147,Smartphone,Electronics,Mumbai,4,18000,2026-07-19
+T1148,Laptop,Electronics,Kolkata,4,55000,2026-09-02
+T1149,Laptop,Electronics,Bangalore,3,55000,2026-07-19
+T1150,Study Table,Furniture,Kolkata,12,4800,2026-10-07
+T1151,Jacket,Clothing,Chennai,0,3500,2026-05-20
+T1152,Study Table,Furniture,Chennai,1,4800,2026-07-19
+T1153,Tea Pack,Grocery,Hyderabad,11,250,2026-07-27
+T1154,Jeans,Clothing,Chennai,3,1800,2026-11-15
+T1155,Laptop,Electronics,Chennai,1,55000,2026-02-12
+T1156,Study Table,Furniture,Mumbai,8,4800,2026-04-04
+T1157,Smartphone,Electronics,Bangalore,4,18000,2026-06-17
+T1158,Sneakers,Clothing,Chennai,6,3200,2026-06-22
+T1159,Office Chair,Furniture,Bangalore,4,6500,2026-05-10
+T1160,Headphones,Electronics,Chennai,1,2500,2026-10-04
+T1161,Smartphone,Electronics,Bangalore,2,18000,2026-02-05
+T1162,Smartphone,Electronics,Delhi,2,18000,2026-04-13
+T1163,Laptop,Electronics,Kolkata,2,55000,2026-05-03
+T1164,T-Shirt,Clothing,Chennai,11,700,2026-02-28
+T1165,Sneakers,Clothing,Chennai,12,3200,2026-05-12
+T1166,Biscuits,Grocery,Mumbai,10,30,2026-11-07
+T1167,Smartwatch,Electronics,Mumbai,3,6000,2026-02-25
+T1168,Laptop,Electronics,Bangalore,4,55000,2026-07-23
+T1169,Sneakers,Clothing,Delhi,10,3200,2026-05-05
+T1170,Smartwatch,Electronics,Hyderabad,3,6000,2026-11-04
+T1171,Smartwatch,Electronics,Kolkata,1,6000,2026-06-27
+T1172,Study Table,Furniture,Hyderabad,6,4800,2026-02-05
+T1173,Tea Pack,Grocery,Delhi,7,250,2026-09-08
+T1174,Smartwatch,Electronics,Chennai,3,6000,2026-08-24
+T1175,T-Shirt,Clothing,Chennai,3,700,2026-09-25
+T1176,Rice 5kg,Grocery,Kolkata,9,450,2026-09-05
+T1177,Notebook,Stationery,Chennai,12,60,2026-10-31
+T1178,Rice 5kg,Grocery,Bangalore,4,450,2026-02-14
+T1179,Rice 5kg,Grocery,Chennai,4,450,2026-08-26
+T1180,Office Chair,Furniture,Bangalore,1,6500,2026-09-11
+T1181,Tea Pack,Grocery,Mumbai,8,250,2026-04-19
+T1182,Biscuits,Grocery,Bangalore,6,30,2026-05-24
+T1183,Rice 5kg,Grocery,Kolkata,1,450,2026-09-22
+T1184,Sneakers,Clothing,Delhi,4,3200,2026-07-28
+T1185,Pen Set,Stationery,Kolkata,4,120,2026-09-01
+T1186,Pen Set,Stationery,Chennai,1,120,2026-02-17
+T1187,Cooking Oil,Grocery,Mumbai,7,180,2026-05-05
+T1188,Cooking Oil,Grocery,Hyderabad,10,180,2026-07-08
+T1189,Pen Set,Stationery,Kolkata,9,120,2026-06-26
+T1190,Study Table,Furniture,Hyderabad,9,4800,2026-06-19
+T1191,Biscuits,Grocery,Hyderabad,8,30,2026-05-19
+T1192,Cooking Oil,Grocery,Bangalore,4,180,2026-03-03
+T1193,Sneakers,Clothing,Bangalore,2,3200,2026-10-02
+T1194,Jeans,Clothing,Mumbai,4,1800,2026-09-05
+T1195,Rice 5kg,Grocery,Hyderabad,10,450,2026-09-26
+T1196,Cooking Oil,Grocery,Delhi,4,180,2026-06-01
+T1197,Jacket,Clothing,Bangalore,3,3500,2026-06-04
+T1198,Laptop,Electronics,Hyderabad,2,55000,2026-05-21
+T1199,Smartphone,Electronics,Delhi,3,18000,2026-03-06
+T1200,Pen Set,Stationery,Delhi,1,120,2026-10-21
