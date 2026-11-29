@@ -1,0 +1,240 @@
+Assignment 2 - Sales Data Processing Using Spark DataFrames
+Program output (console output of `sbt run`, copied from the terminal)
+Name: K. Jai Sarath Chandra | Roll No: DL.AI.U4AID24019
+==========================================================================
+
+=== TASK 2: Load CSV into DataFrame ===
+Total records loaded: 200
+
+=== 3a. Schema and structure ===
+root
+ |-- TransactionID: string (nullable = true)
+ |-- ProductName: string (nullable = true)
+ |-- Category: string (nullable = true)
+ |-- StoreLocation: string (nullable = true)
+ |-- QuantitySold: integer (nullable = true)
+ |-- UnitPrice: integer (nullable = true)
+ |-- TransactionDate: date (nullable = true)
+
++-------------+-----------+-----------+-------------+------------+---------+---------------+
+|TransactionID|ProductName|   Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------+-----------+-------------+------------+---------+---------------+
+|        T1001| Smartwatch|Electronics|        Delhi|           3|     6000|     2026-05-06|
+|        T1002|     Jacket|   Clothing|       Mumbai|          12|     3500|     2026-02-22|
+|        T1003| Headphones|Electronics|      Kolkata|           7|     2500|     2026-01-17|
+|        T1004|     Laptop|Electronics|        Delhi|           2|    55000|     2026-04-30|
+|        T1005|     Laptop|Electronics|      Kolkata|           2|    55000|     2026-10-07|
++-------------+-----------+-----------+-------------+------------+---------+---------------+
+only showing top 5 rows
+
+Columns: TransactionID, ProductName, Category, StoreLocation, QuantitySold, UnitPrice, TransactionDate
+
+=== 3b. Missing / invalid values ===
+Null (missing) count per column:
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|TransactionID|ProductName|Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|            0|          1|       1|            1|           1|        0|              0|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+
+Invalid records (quantity <= 0 or unit price <= 0):
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|TransactionID|ProductName|Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|        T1034|   Rice 5kg| Grocery|    Hyderabad|          -2|      450|     2026-02-27|
+|        T1100|    T-Shirt|Clothing|       Mumbai|           3|        0|     2026-04-01|
+|        T1151|     Jacket|Clothing|      Chennai|           0|     3500|     2026-05-20|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+
+Records after cleaning: 193 (removed 7)
+
+=== 3c. Total sales per transaction ===
++-------------+-----------+------------+---------+----------+
+|TransactionID|ProductName|QuantitySold|UnitPrice|TotalSales|
++-------------+-----------+------------+---------+----------+
+|        T1001| Smartwatch|           3|     6000|     18000|
+|        T1002|     Jacket|          12|     3500|     42000|
+|        T1003| Headphones|           7|     2500|     17500|
+|        T1004|     Laptop|           2|    55000|    110000|
+|        T1005|     Laptop|           2|    55000|    110000|
+|        T1006|Study Table|           8|     4800|     38400|
+|        T1007|   Rice 5kg|           3|      450|      1350|
+|        T1008|   Tea Pack|           3|      250|       750|
+|        T1009|   Tea Pack|           2|      250|       500|
+|        T1010| Smartwatch|           3|     6000|     18000|
++-------------+-----------+------------+---------+----------+
+only showing top 10 rows
+
+=== 3d. Revenue by category ===
++-----------+------------+
+|   Category|TotalRevenue|
++-----------+------------+
+|Electronics|     3583000|
+|   Clothing|      713900|
+|  Furniture|      654100|
+|    Grocery|       93090|
+| Stationery|        8400|
++-----------+------------+
+
+=== 3e. Top 5 best-selling products ===
++-----------+---------+-------+
+|ProductName|UnitsSold|Revenue|
++-----------+---------+-------+
+|Cooking Oil|      112|  20160|
+|   Sneakers|      110| 352000|
+|   Rice 5kg|      106|  47700|
+|Study Table|       97| 465600|
+|   Tea Pack|       96|  24000|
++-----------+---------+-------+
+
+=== 3f. Location-wise revenue ===
++-------------+------------+
+|StoreLocation|TotalRevenue|
++-------------+------------+
+|      Kolkata|     1150700|
+|        Delhi|     1119580|
+|    Hyderabad|      995610|
+|    Bangalore|      852700|
+|      Chennai|      555790|
+|       Mumbai|      378110|
++-------------+------------+
+
+=== 3g. Transactions with total sales > 10000 ===
+Count: 95
++-------------+-----------+-------------+----------+
+|TransactionID|ProductName|StoreLocation|TotalSales|
++-------------+-----------+-------------+----------+
+|        T1133|     Laptop|        Delhi|    220000|
+|        T1148|     Laptop|      Kolkata|    220000|
+|        T1168|     Laptop|    Bangalore|    220000|
+|        T1067|     Laptop|      Chennai|    165000|
+|        T1149|     Laptop|    Bangalore|    165000|
+|        T1036|     Laptop|    Hyderabad|    165000|
+|        T1040|     Laptop|      Kolkata|    165000|
+|        T1086|     Laptop|    Hyderabad|    165000|
+|        T1041|     Laptop|        Delhi|    165000|
+|        T1005|     Laptop|      Kolkata|    110000|
++-------------+-----------+-------------+----------+
+only showing top 10 rows
+
+=== TASK 4a. Category x Location: count, total, average, max ===
++-----------+-------------+------------+------------+--------+-------+
+|   Category|StoreLocation|Transactions|TotalRevenue| AvgSale|MaxSale|
++-----------+-------------+------------+------------+--------+-------+
+|Electronics|        Delhi|          10|      869000| 86900.0| 220000|
+|Electronics|      Kolkata|          11|      864000|78545.45| 220000|
+|Electronics|    Hyderabad|           9|      664500|73833.33| 165000|
+|Electronics|    Bangalore|          10|      641500| 64150.0| 220000|
+|Electronics|      Chennai|          10|      382000| 38200.0| 165000|
+|  Furniture|    Hyderabad|           6|      194600|32433.33|  57600|
+|   Clothing|        Delhi|          12|      188800|15733.33|  32000|
+|  Furniture|      Kolkata|           6|      163500| 27250.0|  57600|
+|Electronics|       Mumbai|           3|      162000| 54000.0|  72000|
+|  Furniture|    Bangalore|           5|      122600| 24520.0|  57600|
++-----------+-------------+------------+------------+--------+-------+
+only showing top 10 rows
+
+=== TASK 4b. Categories with average sale above 5000 (filter after aggregation) ===
++-----------+--------+
+|   Category| AvgSale|
++-----------+--------+
+|Electronics|67603.77|
+|  Furniture|27254.17|
+|   Clothing|14872.92|
++-----------+--------+
+
+=== TASK 4c. Monthly revenue ===
++-------+--------------+
+|  Month|MonthlyRevenue|
++-------+--------------+
+|2026-01|        243020|
+|2026-02|        581620|
+|2026-03|        452560|
+|2026-04|        501670|
+|2026-05|        563440|
+|2026-06|        432280|
+|2026-07|        588790|
+|2026-08|        279500|
+|2026-09|        691690|
+|2026-10|        527000|
+|2026-11|        190920|
++-------+--------------+
+
+=== TASK 5. RDD vs DataFrame ===
+A DataFrame row has a schema:  TransactionID, ProductName, Category, StoreLocation, QuantitySold, UnitPrice, TransactionDate
+An RDD element is just a Row object: [T1001,Smartwatch,Electronics,Delhi,3,6000,2026-05-06]
+RDD result (manual map + reduceByKey):
+  Electronics  3583000
+  Clothing     713900
+  Furniture    654100
+  Grocery      93090
+  Stationery   8400
+DataFrame result (groupBy + agg):
+  Electronics  3583000
+  Clothing     713900
+  Furniture    654100
+  Grocery      93090
+  Stationery   8400
+RDD time: 338.0 ms | DataFrame time: 215.6 ms (tiny data, so timings are only indicative)
+
+=== TASK 7. Lazy evaluation ===
+Defining transformations (filter -> select -> withColumn -> filter)...
+Transformations defined. NO Spark job has run yet (check the Spark UI Jobs tab: nothing new).
+
+=== TASK 6. Execution plan (Catalyst optimizer) ===
+explain() only shows the plan; it still does not run the job.
+== Parsed Logical Plan ==
+'Filter ('Total > 10000)
++- Project [ProductName#18, QuantitySold#21, UnitPrice#22, (QuantitySold#21 * UnitPrice#22) AS Total#644]
+   +- Project [ProductName#18, QuantitySold#21, UnitPrice#22]
+      +- Filter (StoreLocation#20 = Delhi)
+         +- Filter ((QuantitySold#21 > 0) AND (UnitPrice#22 > 0))
+            +- Filter atleastnnonnulls(7, TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#21, UnitPrice#22, TransactionDate#23)
+               +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+
+== Analyzed Logical Plan ==
+ProductName: string, QuantitySold: int, UnitPrice: int, Total: int
+Filter (Total#644 > 10000)
++- Project [ProductName#18, QuantitySold#21, UnitPrice#22, (QuantitySold#21 * UnitPrice#22) AS Total#644]
+   +- Project [ProductName#18, QuantitySold#21, UnitPrice#22]
+      +- Filter (StoreLocation#20 = Delhi)
+         +- Filter ((QuantitySold#21 > 0) AND (UnitPrice#22 > 0))
+            +- Filter atleastnnonnulls(7, TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#21, UnitPrice#22, TransactionDate#23)
+               +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+
+== Optimized Logical Plan ==
+Project [ProductName#18, QuantitySold#21, UnitPrice#22, (QuantitySold#21 * UnitPrice#22) AS Total#644]
++- Filter (((isnotnull(QuantitySold#21) AND isnotnull(UnitPrice#22)) AND isnotnull(StoreLocation#20)) AND ((atleastnnonnulls(7, TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#21, UnitPrice#22, TransactionDate#23) AND ((QuantitySold#21 > 0) AND (UnitPrice#22 > 0))) AND ((StoreLocation#20 = Delhi) AND ((QuantitySold#21 * UnitPrice#22) > 10000))))
+   +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+
+== Physical Plan ==
+*(1) Project [ProductName#18, QuantitySold#21, UnitPrice#22, (QuantitySold#21 * UnitPrice#22) AS Total#644]
++- *(1) Filter (((((((isnotnull(QuantitySold#21) AND isnotnull(UnitPrice#22)) AND isnotnull(StoreLocation#20)) AND atleastnnonnulls(7, TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#21, UnitPrice#22, TransactionDate#23)) AND (QuantitySold#21 > 0)) AND (UnitPrice#22 > 0)) AND (StoreLocation#20 = Delhi)) AND ((QuantitySold#21 * UnitPrice#22) > 10000))
+   +- FileScan csv [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] Batched: false, DataFilters: [isnotnull(QuantitySold#21), isnotnull(UnitPrice#22), isnotnull(StoreLocation#20), atleastnnonnul..., Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/hi/Desktop/SalesAnalysis/data/sales_data.csv], PartitionFilters: [], PushedFilters: [IsNotNull(QuantitySold), IsNotNull(UnitPrice), IsNotNull(StoreLocation), GreaterThan(QuantitySol..., ReadSchema: struct<TransactionID:string,ProductName:string,Category:string,StoreLocation:string,QuantitySold:...
+
+Now calling an ACTION (show) - this triggers the real job:
++------------+------------+---------+------+
+| ProductName|QuantitySold|UnitPrice| Total|
++------------+------------+---------+------+
+|  Smartwatch|           3|     6000| 18000|
+|      Laptop|           2|    55000|110000|
+|      Jacket|           6|     3500| 21000|
+|      Laptop|           3|    55000|165000|
+|      Jacket|           4|     3500| 14000|
+|  Headphones|          12|     2500| 30000|
+|      Laptop|           2|    55000|110000|
+|Office Chair|           2|     6500| 13000|
+|    Sneakers|          10|     3200| 32000|
+|       Jeans|           9|     1800| 16200|
+|       Jeans|          10|     1800| 18000|
+|  Smartphone|           4|    18000| 72000|
+|  Smartphone|           3|    18000| 54000|
+| Study Table|           3|     4800| 14400|
+|Office Chair|           4|     6500| 26000|
+|      Laptop|           4|    55000|220000|
+|    Sneakers|           7|     3200| 22400|
+|  Smartphone|           2|    18000| 36000|
+|    Sneakers|          10|     3200| 32000|
+|    Sneakers|           4|     3200| 12800|
++------------+------------+---------+------+
+only showing top 20 rows
